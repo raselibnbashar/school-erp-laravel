@@ -1,0 +1,5 @@
+[25-Dec-2023 07:29:19 UTC] PHP Warning:  Version warning: Imagick was compiled against ImageMagick version 1808 but version 1809 is loaded. Imagick will run but may behave surprisingly in Unknown on line 0
+[25-Dec-2023 07:29:39 UTC] PHP Warning:  Version warning: Imagick was compiled against ImageMagick version 1808 but version 1809 is loaded. Imagick will run but may behave surprisingly in Unknown on line 0
+[17-May-2025 08:51:24 Asia/Dhaka] PHP Fatal error:  Cannot declare class App\Http\Livewire\Front\Result\Resultindex, because the name is already in use in /home/chilflms/public_html/app/Http/Livewire/Result/Resultindex.php on line 7
+[17-May-2025 08:53:23 Asia/Dhaka] PHP Fatal error:  Cannot declare class App\Http\Livewire\Front\Result\Resultindex, because the name is already in use in /home/chilflms/public_html/app/Http/Livewire/Result/Resultindex.php on line 7
+[17-May-2025 08:57:37 Asia/Dhaka] PHP Fatal error:  Cannot declare class App\Http\Livewire\Front\Result\Resultindex, because the name is already in use in /home/chilflms/public_html/app/Http/Livewire/Result/Resultindex.php on line 7

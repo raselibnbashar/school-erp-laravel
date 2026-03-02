@@ -1,0 +1,7 @@
+RewriteEngine on
+RewriteCond %{REQUEST_URI} !^public
+RewriteRule ^(.*)$ public/$1 [L]
+RewriteEngine on
+RewriteCond %{HTTP_HOST} ^childcarehighschool\.com$ [OR]
+RewriteCond %{HTTP_HOST} ^www\.childcarehighschool\.com$
+RewriteRule ^public_html$ "https\:\/\/childcarehighschool\.com\/" [R=301,L]
